@@ -25,8 +25,7 @@ A modern, responsive implementation of the classic Snake game, built using vanil
 5. Avoid hitting the walls or the snake's own body to stay alive.
 
 ## 📝 Credits
-
-Developed by **Komal Patidar**.
+Developed by **Ketakshi Koshti**.
 
 ## 📄 License
 This project is open-source and free to use for learning or personal projects.
